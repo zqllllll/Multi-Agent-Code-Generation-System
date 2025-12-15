@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arXiv CS Daily - Track Latest Computer Science Research</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="site-title">
+                    <i class="fas fa-newspaper"></i> arXiv CS Daily
+                </h1>
+                <p class="site-subtitle">Track the latest computer science research papers from arXiv.org</p>
+            </div>
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item active">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-file-alt"></i> All Papers
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-layer-group"></i> Categories
+                            <i class="fas fa-chevron-down dropdown-icon"></i>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item" data-category="cs.AI">Artificial Intelligence</a>
+                            <a href="#" class="dropdown-item" data-category="cs.CV">Computer Vision</a>
+                            <a href="#" class="dropdown-item" data-category="cs.LG">Machine Learning</a>
+                            <a href="#" class="dropdown-item" data-category="cs.CL">Computational Linguistics</a>
+                            <a href="#" class="dropdown-item" data-category="cs.RO">Robotics</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-star"></i> Favorites
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <h2 class="hero-title">Discover Cutting-Edge Research</h2>
+                <p class="hero-description">
+                    Browse by category or view the most recent submissions across all CS fields. 
+                    Updated daily with the latest arXiv preprints.
+                </p>
+                
+                <div class="search-container hero-search">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="main-search" placeholder="Search papers by title, author, abstract, or keywords...">
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Grid -->
+        <section class="categories-section">
+            <div class="section-header">
+                <h2>Computer Science Categories</h2>
+                <p>arXiv's Computer Science (cs) archive is organized into the following subject categories:</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card" data-category="cs.AI">
+                    <div class="category-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="category-title">Artificial Intelligence</h3>
+                    <p class="category-description">Machine learning, neural networks, knowledge representation, reasoning</p>
+                    <button class="category-btn" data-category="cs.AI">
+                        Browse Papers
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="category-card" data-category="cs.CV">
+                    <div class="category-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="category-title">Computer Vision</h3>
+                    <p class="category-description">Image processing, object recognition, 3D reconstruction, video analysis</p>
+                    <button class="category-btn" data-category="cs.CV">
+                        Browse Papers
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="category-card" data-category="cs.LG">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="category-title">Machine Learning</h3>
+                    <p class="category-description">Deep learning, statistical learning, reinforcement learning, optimization</p>
+                    <button class="category-btn" data-category="cs.LG">
+                        Browse Papers
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="category-card" data-category="cs.CL">
+                    <div class="category-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3 class="category-title">Computational Linguistics</h3>
+                    <p class="category-description">NLP, text mining, speech recognition, machine translation</p>
+                    <button class="category-btn" data-category="cs.CL">
+                        Browse Papers
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="category-card" data-category="cs.RO">
+                    <div class="category-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="category-title">Robotics</h3>
+                    <p class="category-description">Autonomous systems, control theory, motion planning, human-robot interaction</p>
+                    <button class="category-btn" data-category="cs.RO">
+                        Browse Papers
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="category-card" data-category="cs.NE">
+                    <div class="category-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="category-title">Neural & Evolutionary</h3>
+                    <p class="category-description">Neural networks, genetic algorithms, neuroevolution, computational neuroscience</p>
+                    <button class="category-btn" data-category="cs.NE">
+                        Browse Papers
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Papers Feed -->
+        <section class="papers-section">
+            <div class="section-header">
+                <h2 id="feed-title">Latest Papers</h2>
+                <div class="section-controls">
+                    <div class="view-controls">
+                        <button id="toggle-abstracts" class="view-btn">
+                            <i class="fas fa-eye"></i> Show Abstracts
+                        </button>
+                        <button id="sort-by-date" class="view-btn">
+                            <i class="fas fa-sort-amount-down"></i> Newest First
+                        </button>
+                    </div>
+                    
+                    <div class="stats-display">
+                        <span class="stat">
+                            <i class="fas fa-file-alt"></i>
+                            Total: <span id="total-papers">10</span>
+                        </span>
+                        <span class="stat">
+                            <i class="fas fa-filter"></i>
+                            Showing: <span id="showing-papers">10</span>
+                        </span>
+                        <span class="stat">
+                            <i class="fas fa-clock"></i>
+                            Updated: <span id="last-updated">Today</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Papers Container -->
+            <div class="papers-container" id="papers-container">
+                <!-- Papers will be loaded here dynamically -->
+                <div class="loading-state">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Loading papers...</p>
+                </div>
+            </div>
+            
+            <div class="empty-state" id="empty-state">
+                <i class="fas fa-search"></i>
+                <h3>No papers found</h3>
+                <p>Try adjusting your search or filter criteria</p>
+            </div>
+        </section>
+
+        <!-- Detail Page (hidden by default) -->
+        <section class="detail-section" id="detail-section" style="display: none;">
+            <div class="detail-header">
+                <button id="back-to-list" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Papers
+                </button>
+                <h2 id="detail-title">Paper Details</h2>
+            </div>
+            
+            <div class="paper-detail-container" id="paper-detail">
+                <!-- Paper details will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h3><i class="fas fa-newspaper"></i> arXiv CS Daily</h3>
+                <p>Tracking computer science research since 2024</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Categories</h4>
+                    <a href="#" data-category="cs.AI">Artificial Intelligence</a>
+                    <a href="#" data-category="cs.CV">Computer Vision</a>
+                    <a href="#" data-category="cs.LG">Machine Learning</a>
+                    <a href="#" data-category="cs.CL">Computational Linguistics</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <a href="https://arxiv.org" target="_blank">arXiv.org</a>
+                    <a href="#" id="favorites-link">My Favorites</a>
+                    <a href="#" id="recent-link">Recent Papers</a>
+                    <a href="#" id="trending-link">Trending</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>About</h4>
+                    <a href="#">About This Project</a>
+                    <a href="#">API Access</a>
+                    <a href="#">Contribute</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>Data sourced from <a href="https://arxiv.org" target="_blank">arXiv.org</a> • Updated daily with latest preprints</p>
+            <p class="copyright">© 2024 arXiv CS Daily • COMP7103C Course Assignment</p>
+        </div>
+    </footer>
+
+    <!-- Modal for citations -->
+    <div class="modal" id="citation-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Generate Citation</h3>
+                <button class="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="citation-format">
+                    <h4>BibTeX</h4>
+                    <pre id="bibtex-citation" class="citation-code">@article{paper_id,
+    title={Paper Title},
+    author={Author List},
+    year={2024},
+    eprint={paper_id},
+    archivePrefix={arXiv},
+    primaryClass={cs.CV}
+}</pre>
+                    <button class="copy-btn" data-target="bibtex-citation">
+                        <i class="far fa-copy"></i> Copy BibTeX
+                    </button>
+                </div>
+                
+                <div class="citation-format">
+                    <h4>APA Format</h4>
+                    <pre id="apa-citation" class="citation-text">Author, A. A., Author, B. B., & Author, C. C. (2024). Paper title. arXiv preprint arXiv:paper_id.</pre>
+                    <button class="copy-btn" data-target="apa-citation">
+                        <i class="far fa-copy"></i> Copy APA
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
